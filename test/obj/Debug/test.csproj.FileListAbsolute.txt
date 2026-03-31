@@ -1,0 +1,9 @@
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\bin\Debug\test.exe.config
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\bin\Debug\test.exe
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\bin\Debug\test.pdb
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\obj\Debug\test.csproj.CoreCompileInputs.cache
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\obj\Debug\test.csproj.CopyComplete
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\obj\Debug\test.exe
+C:\Users\Leo\source\repos\VUV-BENZISKA\test\obj\Debug\test.pdb

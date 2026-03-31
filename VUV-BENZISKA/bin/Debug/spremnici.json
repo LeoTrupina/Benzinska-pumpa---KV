@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "naziv": "Benzin",
+    "kapacitet": 20000,
+    "trenutno_stanje": 19361,
+    "cijena_po_litri": 1.56
+  },
+  {
+    "id": 2,
+    "naziv": "Dizel",
+    "kapacitet": 20000,
+    "trenutno_stanje": 17800,
+    "cijena_po_litri": 1.34
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "ime": "Leo",
+    "prezime":  "Trupina",
+     "lozinka": "LT01"
+  },
+  {
+    "id": "2",
+    "ime": "Dorotea",
+    "prezime": "Adam",
+    "lozinka": "DA02"
+  },
+  {
+    "id": "3",
+    "ime": "Mihael",
+    "prezime":  "Skvaric",
+     "lozinka":  "MS03"
+  },
+  {
+    "id": "4",
+    "ime": "Adriano",
+    "prezime": "Vilic",
+     "lozinka":  "AV04"
+  },
+  {
+    "id": "5",
+    "ime": "Luka",
+    "prezime": "Barcan",
+    "lozinka": "LB05"
+  },
+  {
+    "id": "6",
+    "ime": "Ilija",
+    "prezime": "Nestorovski",
+    "lozinka": "IN06"
+  }
+]

@@ -1,0 +1,17 @@
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\VUV-BENZISKA.exe.config
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\VUV-BENZISKA.exe
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\VUV-BENZISKA.pdb
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\obj\Debug\VUV-BENZISKA.csproj.AssemblyReference.cache
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\obj\Debug\VUV-BENZISKA.csproj.CoreCompileInputs.cache
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\obj\Debug\VUV-BENZISKA.csproj.CopyComplete
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\obj\Debug\VUV-BENZISKA.exe
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\obj\Debug\VUV-BENZISKA.pdb
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\config.json
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\vrste_placanja.json
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\racuni.json
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\spremnici.json
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\ConsoleTables.dll
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\ConsoleTables.pdb
+C:\Users\Leo\source\repos\VUV-BENZISKA\VUV-BENZISKA\bin\Debug\benzinska_crpka.json
